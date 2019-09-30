@@ -7,6 +7,9 @@ Nick completed work on the grammar
 ### September 25th
 All group members present. Buster began work on the parse tree. Taylor, Nick, and Landon began work on the Java database functionality with Taylor as primary programmer.
 
+### September 26th
+Nick and Buster met and finished work on the parse tree listener functions.
+
 ### September 27th
 Nick, Buster, and Landon present. Finished the parse tree walker and began work on pushing terminal strings into a token list to be used to create a postfix operation scheme. Conceptualized the link between parse tree walker and database functionality.
 
