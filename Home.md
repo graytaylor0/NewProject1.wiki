@@ -12,3 +12,6 @@ Nick, Buster, and Landon present. Finished the parse tree walker and began work 
 
 ### September 29th
 All group members present. Taylor, Nick and Landon continued development on Java database functions. Buster cleaned up previous commits and continued working on pushing terminal strings into the token list. Spicy merge conflicts resolved.
+
+### September 30th
+All group members present. Taylor and Nick continued work on the processQueries function. Buster and Landon continued work on the processCommand function. Requirement changes necessitated a shift in work timelines. 
