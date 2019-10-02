@@ -18,3 +18,6 @@ All group members present. Taylor, Nick and Landon continued development on Java
 
 ### September 30th
 All group members present. Taylor and Nick continued work on the processQueries function. Buster and Landon continued work on the processCommand function. Requirement changes necessitated a shift in work timelines. 
+
+### October 2nd
+All group members present. Work continued as previously logged. Requirement changes led to a shift in project development direction. 
