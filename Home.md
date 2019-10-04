@@ -21,3 +21,6 @@ All group members present. Taylor and Nick continued work on the processQueries 
 
 ### October 2nd
 All group members present. Work continued as previously logged. Requirement changes led to a shift in project development direction. 
+
+### October 4th
+All group members present. Finalized work on the processCommand function. Phase 2 submitted.
