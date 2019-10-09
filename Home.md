@@ -24,3 +24,12 @@ All group members present. Work continued as previously logged. Requirement chan
 
 ### October 4th
 All group members present. Finalized work on the processCommand function. Phase 2 submitted.
+
+### October 7th
+All members present. Landon started work on the GUI. Nick and Taylor started work on the data parsing.
+
+### October 8th
+Landon continued working on the GUI.
+
+### October 9th
+All members present. Work continued on both the GUI and the data parsing.
