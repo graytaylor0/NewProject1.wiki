@@ -26,10 +26,10 @@ All group members present. Work continued as previously logged. Requirement chan
 All group members present. Finalized work on the processCommand function. Phase 2 submitted.
 
 ### October 7th
-All members present. Landon started work on the GUI. Nick and Taylor started work on the data parsing.
+All members present. Landon started work on the GUI. Nick and Taylor started work on the data parsing. Python was decided on as the primary method for data parsing. Swing will be the package used for the GUI.
 
 ### October 8th
-Landon continued working on the GUI.
+Landon continued working on the GUI. The GUI was redesigned to not allow user-level access to the insertion, deletion, and update operations.
 
 ### October 9th
-All members present. Work continued on both the GUI and the data parsing.
+All members present. Work continued on both the GUI and the data parsing. An advanced search tab was added to the GUI to allow the user to make conditional searches. Planning for implementation of the "Degrees of Kevin Bacon" problem begins.
