@@ -33,3 +33,9 @@ Landon continued working on the GUI. The GUI was redesigned to not allow user-le
 
 ### October 9th
 All members present. Work continued on both the GUI and the data parsing. An advanced search tab was added to the GUI to allow the user to make conditional searches. Planning for implementation of the "Degrees of Kevin Bacon" problem begins.
+
+### October 11th
+All members present. Work continued as previously allocated. Nick began working on the finalized queries.
+
+### October 13th
+Nick, Landon, and Taylor present. Work on connecting the GUI with the database functionality began. Parser completed by Taylor. Basic search completed by Landon. Query 2 was fixed and query 5 was finished by Nick. 
