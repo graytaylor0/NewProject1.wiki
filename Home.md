@@ -39,3 +39,6 @@ All members present. Work continued as previously allocated. Nick began working 
 
 ### October 13th
 Nick, Landon, and Taylor present. Work on connecting the GUI with the database functionality began. Parser completed by Taylor. Basic search completed by Landon. Query 2 was fixed and query 5 was finished by Nick. 
+
+### October 14th
+All members present. Buster, Taylor, and Nick put the finishing touches on the parser. Landon connected the GUI to the finalized queries with Nick assisting.
