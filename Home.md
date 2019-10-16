@@ -42,3 +42,6 @@ Nick, Landon, and Taylor present. Work on connecting the GUI with the database f
 
 ### October 14th
 All members present. Buster, Taylor, and Nick put the finishing touches on the parser. Landon connected the GUI to the finalized queries with Nick assisting.
+
+### October 16th
+All members present. The team worked on updating the grammar rules to properly deal with special characters.
